@@ -1,0 +1,31 @@
+.button {
+    appearance: none;
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgb(15 23 42 / 0.18);
+}
+
+.button:hover {
+    cursor: pointer;
+    box-shadow: 0 10px 10px rgb(15 23 42 / 0.18);
+}
+
+.button-primary {
+    background-color: var(--primary);
+    color: white;
+}
+
+.button-secondary {
+    background-color: white;
+}
+
+.button-destructive {
+    background-color: var(--error);
+    color: white;
+}
+
+.button:disabled {
+    background-color: var(--surface-alt);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}

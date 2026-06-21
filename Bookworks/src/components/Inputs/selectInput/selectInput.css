@@ -1,0 +1,56 @@
+.select-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.select-control {
+    position: relative;
+}
+
+.select-trigger {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding-right: 36px;
+    text-align: left;
+}
+
+.select-trigger:hover {
+    cursor: pointer;
+}
+
+.select-trigger:disabled {
+    cursor: not-allowed;
+}
+
+.select-placeholder {
+    color: var(--text-muted);
+}
+
+.select-options {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% + 4px);
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background-color: var(--surface);
+    box-shadow: 0 8px 16px rgb(15 23 42 / 0.12);
+}
+
+.select-icon {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    color: var(--text-muted);
+    pointer-events: none;
+    transform: translateY(-50%);
+    transition: transform 0.15s ease;
+}
+
+.select-icon-open {
+    transform: translateY(-50%) rotate(180deg);
+}

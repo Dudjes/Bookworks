@@ -1,23 +1,25 @@
-type ButtonVariant = 'primary' | 'secondary' | 'destructive'
+import './button.css';
+
+export type MainVariant = 'primary' | 'secondary' | 'destructive'
 
 type ButtonProps = {
     children: React.ReactNode;
-    variant?: ButtonVariant;
+    variant?: MainVariant;
     width?: React.CSSProperties['width'];
     height?: React.CSSProperties['height'];
-    disabled?: boolean;
     type?: 'button' | 'submit' | 'reset';
+    disabled?: boolean;
     onClick?: () => void;
     className?: string;  
 }
 
 export default function BWButton({
     children,
-    variant = 'primary',
+    variant,
     width,
     height,
     type = 'button',
-    disabled = false,
+    disabled,
     onClick,
     className = ''
 }: ButtonProps){

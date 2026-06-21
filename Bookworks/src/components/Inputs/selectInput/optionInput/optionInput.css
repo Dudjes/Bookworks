@@ -1,0 +1,35 @@
+.option-input {
+    appearance: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 36px;
+    border: none;
+    background-color: var(--surface);
+    color: var(--text-primary);
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.option-input:hover {
+    background-color: var(--surface-alt);
+    cursor: pointer;
+}
+
+.option-input-selected {
+    background-color: var(--primary-light);
+}
+
+.option-icon {
+    display: inline-flex;
+    color: var(--text-secondary);
+}
+
+.option-text {
+    flex: 1;
+}
+
+.option-input input[type="checkbox"] {
+    margin: 0;
+}

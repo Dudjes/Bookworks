@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Brand */
+  --primary: #4F8CC9;
+  --primary-dark: #3D76AF;
+  --primary-light: #DCEAF8;
+
+  /* Backgrounds */
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-alt: #F3F8FC;
+
+  /* Text */
+  --text-primary: #243447;
+  --text-secondary: #52606D;
+  --text-muted: #7B8794;
+  --text-white: #FFFFFF;
+
+  /* Borders */
+  --border: #D9E2EC;
+
+  /* Status */
+  --success: #4CAF50;
+  --warning: #F0B429;
+  --error: #D64545;
+}
+
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

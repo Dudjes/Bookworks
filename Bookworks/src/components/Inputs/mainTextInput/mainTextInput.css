@@ -1,0 +1,31 @@
+.input-field {
+    display: grid;
+    gap: 6px;
+    color: var(--text-primary);
+}
+
+.input-label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.input {
+    appearance: none;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background-color: var(--surface);
+    color: var(--text-primary);
+    padding: 0 12px;
+    outline: none;
+}
+
+.input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgb(79 140 201 / 0.18);
+}
+
+.input:disabled {
+    background-color: var(--surface-alt);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}

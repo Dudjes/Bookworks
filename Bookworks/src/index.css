@@ -1,0 +1,29 @@
+.demo-page {
+    display: grid;
+    gap: 32px;
+    max-width: 760px;
+    padding: 32px;
+}
+
+.demo-section {
+    display: grid;
+    gap: 16px;
+}
+
+.demo-section h2 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 20px;
+}
+
+.demo-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.demo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
